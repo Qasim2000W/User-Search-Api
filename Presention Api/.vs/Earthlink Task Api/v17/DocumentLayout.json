@@ -71,8 +71,7 @@
               "RelativeToolTip": "..\\DTO\\SearchesDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T03:13:04.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T03:13:04.31Z"
             },
             {
               "$type": "Document",
@@ -82,7 +81,7 @@
               "RelativeDocumentMoniker": "..\\DataAccess\\ClsSearchesData.cs",
               "ToolTip": "H:\\Earthlink Api\\DataAccess\\ClsSearchesData.cs",
               "RelativeToolTip": "..\\DataAccess\\ClsSearchesData.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAowDkAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wDkAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-05T03:11:04.094Z",
               "EditorCaption": ""
@@ -97,8 +96,7 @@
               "RelativeToolTip": "..\\DTO\\ClientDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T01:28:41.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T01:28:41.305Z"
             },
             {
               "$type": "Document",
@@ -110,21 +108,19 @@
               "RelativeToolTip": "..\\Business\\ClsClient.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAiwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T23:45:56.463Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T23:45:56.463Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Business",
+              "Title": "Business.csproj",
               "DocumentMoniker": "H:\\Earthlink Api\\Business\\Business.csproj",
               "RelativeDocumentMoniker": "..\\Business\\Business.csproj",
               "ToolTip": "H:\\Earthlink Api\\Business\\Business.csproj",
               "RelativeToolTip": "..\\Business\\Business.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-04T23:45:11.638Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T23:45:11.638Z"
             },
             {
               "$type": "Document",
@@ -136,8 +132,7 @@
               "RelativeToolTip": "..\\DataAccess\\ClsClientData.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAgwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T22:11:48.57Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T22:11:48.57Z"
             },
             {
               "$type": "Document",
@@ -149,8 +144,7 @@
               "RelativeToolTip": "..\\DataAccess\\ClsConnecting.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T21:53:00.613Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T21:53:00.613Z"
             },
             {
               "$type": "Document",
@@ -162,8 +156,7 @@
               "RelativeToolTip": "Controllers\\EarthlinkApiController.cs",
               "ViewState": "AgIAAIcAAAAAAAAAAAAmwKMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T21:49:11.171Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T21:49:11.171Z"
             },
             {
               "$type": "Document",
@@ -175,21 +168,19 @@
               "RelativeToolTip": "..\\Business\\ClsSearches.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAAkwDAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-05T03:22:23.335Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T03:22:23.335Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "DTO",
+              "Title": "DTO.csproj",
               "DocumentMoniker": "H:\\Earthlink Api\\DTO\\DTO.csproj",
               "RelativeDocumentMoniker": "..\\DTO\\DTO.csproj",
               "ToolTip": "H:\\Earthlink Api\\DTO\\DTO.csproj",
               "RelativeToolTip": "..\\DTO\\DTO.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-11-05T03:26:39.947Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-05T03:26:39.947Z"
             },
             {
               "$type": "Document",
@@ -212,8 +203,7 @@
               "RelativeToolTip": "..\\..\\Server Register Visit\\Data Access\\DataAccessLayer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T21:11:04.197Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T21:11:04.197Z"
             },
             {
               "$type": "Document",
@@ -225,8 +215,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T19:49:22.72Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T19:49:22.72Z"
             },
             {
               "$type": "Document",
@@ -238,8 +227,7 @@
               "RelativeToolTip": "appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-04T19:46:03.341Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T19:46:03.341Z"
             },
             {
               "$type": "Document",
@@ -251,8 +239,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-04T19:45:05.693Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T19:45:05.693Z"
             }
           ]
         }
