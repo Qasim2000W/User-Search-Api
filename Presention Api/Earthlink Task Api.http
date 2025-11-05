@@ -1,0 +1,6 @@
+@Earthlink_Task_Api_HostAddress = http://localhost:5199
+
+GET {{Earthlink_Task_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

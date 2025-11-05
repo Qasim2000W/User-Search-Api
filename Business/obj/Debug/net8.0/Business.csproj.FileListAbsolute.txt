@@ -1,0 +1,17 @@
+H:\Earthlink Api\Business\bin\Debug\net8.0\Business.deps.json
+H:\Earthlink Api\Business\bin\Debug\net8.0\Business.dll
+H:\Earthlink Api\Business\bin\Debug\net8.0\Business.pdb
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.AssemblyInfoInputs.cache
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.AssemblyInfo.cs
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.csproj.CoreCompileInputs.cache
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.dll
+H:\Earthlink Api\Business\obj\Debug\net8.0\refint\Business.dll
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.pdb
+H:\Earthlink Api\Business\obj\Debug\net8.0\ref\Business.dll
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.csproj.AssemblyReference.cache
+H:\Earthlink Api\Business\bin\Debug\net8.0\DataAccess.dll
+H:\Earthlink Api\Business\bin\Debug\net8.0\DTO.dll
+H:\Earthlink Api\Business\bin\Debug\net8.0\DataAccess.pdb
+H:\Earthlink Api\Business\bin\Debug\net8.0\DTO.pdb
+H:\Earthlink Api\Business\obj\Debug\net8.0\Business.csproj.Up2Date

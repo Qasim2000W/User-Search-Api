@@ -1,0 +1,15 @@
+H:\Earthlink Api\DataAccess\bin\Debug\net8.0\DataAccess.deps.json
+H:\Earthlink Api\DataAccess\bin\Debug\net8.0\DataAccess.dll
+H:\Earthlink Api\DataAccess\bin\Debug\net8.0\DataAccess.pdb
+H:\Earthlink Api\DataAccess\bin\Debug\net8.0\DTO.dll
+H:\Earthlink Api\DataAccess\bin\Debug\net8.0\DTO.pdb
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.csproj.AssemblyReference.cache
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfoInputs.cache
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfo.cs
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.csproj.CoreCompileInputs.cache
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.csproj.Up2Date
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.dll
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\refint\DataAccess.dll
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\DataAccess.pdb
+H:\Earthlink Api\DataAccess\obj\Debug\net8.0\ref\DataAccess.dll

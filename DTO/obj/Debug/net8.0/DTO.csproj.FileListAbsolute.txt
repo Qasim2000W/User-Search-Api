@@ -1,0 +1,11 @@
+H:\Earthlink Api\DTO\bin\Debug\net8.0\DTO.deps.json
+H:\Earthlink Api\DTO\bin\Debug\net8.0\DTO.dll
+H:\Earthlink Api\DTO\bin\Debug\net8.0\DTO.pdb
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.AssemblyInfoInputs.cache
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.AssemblyInfo.cs
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.csproj.CoreCompileInputs.cache
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.dll
+H:\Earthlink Api\DTO\obj\Debug\net8.0\refint\DTO.dll
+H:\Earthlink Api\DTO\obj\Debug\net8.0\DTO.pdb
+H:\Earthlink Api\DTO\obj\Debug\net8.0\ref\DTO.dll
